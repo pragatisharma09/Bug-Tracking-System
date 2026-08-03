@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BugNexis — Reports & Analytics</title>
+<link rel="stylesheet" href="report.css">
+</head>
+
+<body>
+
+<div class="layout">
+     
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bug text-white"><path d="m8 2 1.88 1.88"></path><path d="M14.12 3.88 16 2"></path><path d="M9 7.13v-1a3.003 3.003 0 1 1 6 0v1"></path><path d="M12 20c-3.3 0-6-2.7-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v3c0 3.3-2.7 6-6 6"></path><path d="M12 20v-9"></path><path d="M6.53 9C4.6 8.8 3 7.1 3 5"></path><path d="M6 13H2"></path><path d="M3 21c0-2.1 1.7-3.9 3.8-4"></path><path d="M20.97 5c0 2.1-1.6 3.8-3.5 4"></path><path d="M22 13h-4"></path><path d="M17.2 17c2.1.1 3.8 1.9 3.8 4"></path></svg></span>
+      <span class="brand-name">BugNexis</span>
+    </div>
+
+    <nav class="nav">
+      <a href="../Dashboard/dashboard.html" class="nav-item"><span class="nav-icon"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layout-dashboard"><rect width="7" height="9" x="3" y="3" rx="1"></rect><rect width="7" height="5" x="14" y="3" rx="1"></rect><rect width="7" height="9" x="14" y="12" rx="1"></rect><rect width="7" height="5" x="3" y="16" rx="1"></rect></svg></span> Dashboard</a>
+      <a href="../Bugs/bugs.html" class="nav-item"><span class="nav-icon"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bug"><path d="m8 2 1.88 1.88"></path><path d="M14.12 3.88 16 2"></path><path d="M9 7.13v-1a3.003 3.003 0 1 1 6 0v1"></path><path d="M12 20c-3.3 0-6-2.7-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v3c0 3.3-2.7 6-6 6"></path><path d="M12 20v-9"></path><path d="M6.53 9C4.6 8.8 3 7.1 3 5"></path><path d="M6 13H2"></path><path d="M3 21c0-2.1 1.7-3.9 3.8-4"></path><path d="M20.97 5c0 2.1-1.6 3.8-3.5 4"></path><path d="M22 13h-4"></path><path d="M17.2 17c2.1.1 3.8 1.9 3.8 4"></path></svg></span> Bugs</a>
+      <a href="../Bugs/bugs.html" class="nav-item"><span class="nav-icon"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder-kanban"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z"></path><path d="M8 10v4"></path><path d="M12 10v2"></path><path d="M16 10v6"></path></svg></span> Projects</a>
+      <a href="../Reports/report.html" class="nav-item active"><span class="nav-icon"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chart-column"><path d="M3 3v16a2 2 0 0 0 2 2h16"></path><path d="M18 17V9"></path><path d="M13 17V5"></path><path d="M8 17v-3"></path></svg></span> Reports</a>
+      <a href="../Settings/setting.html" class="nav-item"><span class="nav-icon"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-settings"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"></path><circle cx="12" cy="12" r="3"></circle></svg></span> Settings</a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="avatar">AK</div>
+      <div class="user-info">
+        <div class="user-name">Alex Kim</div>
+        <div class="user-role">Admin</div>
+      </div>
+      <span class="logout-icon"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-log-out text-indigo-300 flex-shrink-0 cursor-pointer hover:text-white"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" x2="9" y1="12" y2="12"></line></svg></span>
+    </div>
+  </aside>
+
+  <!-- Main content -->
+  <main class="main">
+
+    <!-- Topbar -->
+    <header class="topbar">
+      <h1 class="page-title">Reports & Analytics</h1>
+      <div class="search-box">
+        <span class="search-icon"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search absolute left-3 top-1/2 -translate-y-1/2 text-muted-foreground"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg></span>
+        <input type="text" placeholder="Search bugs, projects...">
+      </div>
+      <div class="topbar-right">
+        <span class="bell"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bell"><path d="M10.268 21a2 2 0 0 0 3.464 0"></path><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"></path></svg><span class="dot"></span></span>
+        <div class="account">
+          <div class="avatar small">AK</div>
+          <span>Alex Kim</span>
+          <span class="chevron"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down text-muted-foreground hidden md:block"><path d="m6 9 6 6 6-6"></path></svg></span>
+        </div>
+      </div>
+    </header>
+    
+    <!-- Stat cards -->
+    <section class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-label">Avg Resolution Time</div>
+        <div class="stat-value purple">3.2 <span>days</span></div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Bug Reopen Rate</div>
+        <div class="stat-value orange">4.1%</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Bugs This Month</div>
+        <div class="stat-value dark">36</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Resolution Rate</div>
+        <div class="stat-value green">78%</div>
+      </div>
+    </section>
+
+    <!-- Charts row -->
+    <section class="charts-grid">
+
+      <!-- Bug Status Distribution (pie) -->
+       <div class="chart-card">
+    <h2 class="chart-title">Bug Status Distribution</h2>
+    <p class="chart-subtitle">Current snapshot across all projects</p>
+
+    <div class="pie-row">
+      <div class="pie-chart"></div>
+
+      <ul class="legend">
+        <li>
+          <span class="legend-label"><span class="dot-mark red"></span>Open</span>
+          <span class="legend-bar"><span class="bar-fill red" style="width:73%"></span></span>
+          <span class="legend-value">42</span>
+        </li>
+        <li>
+          <span class="legend-label"><span class="dot-mark orange"></span>In Progress</span>
+          <span class="legend-bar"><span class="bar-fill orange" style="width:49%"></span></span>
+          <span class="legend-value">28</span>
+        </li>
+        <li>
+          <span class="legend-label"><span class="dot-mark green"></span>Resolved</span>
+          <span class="legend-bar"><span class="bar-fill green" style="width:100%"></span></span>
+          <span class="legend-value">67</span>
+        </li>
+        <li>
+          <span class="legend-label"><span class="dot-mark gray"></span>Closed</span>
+          <span class="legend-bar"><span class="bar-fill gray" style="width:28%"></span></span>
+          <span class="legend-value">19</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+  
+      <!-- Bugs per Project (bar chart) -->
+      <div class="chart-card">
+        <h2 class="chart-title">Bugs per Project</h2>
+        <p class="chart-subtitle">Total open + in-progress bugs by project</p>
+
+        <div class="bar-chart">
+          <div class="y-axis">
+            <span>36</span>
+            <span>27</span>
+            <span>18</span>
+            <span>9</span>
+            <span>0</span>
+          </div>
+          <div class="bars">
+            <div class="bar-col">
+              <div class="bar" style="height:100%"></div>
+              <span class="bar-label">Web App</span>
+            </div>
+            <div class="bar-col">
+              <div class="bar" style="height:39%"></div>
+              <span class="bar-label">Auth</span>
+            </div>
+            <div class="bar-col">
+              <div class="bar" style="height:86%"></div>
+              <span class="bar-label">API</span>
+            </div>
+            <div class="bar-col">
+              <div class="bar" style="height:64%"></div>
+              <span class="bar-label">Mobile</span>
+            </div>
+            <div class="bar-col">
+              <div class="bar" style="height:31%"></div>
+              <span class="bar-label">Reports</span>
+            </div>
+            <div class="bar-col">
+              <div class="bar" style="height:22%"></div>
+              <span class="bar-label">Notifs</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bug Resolution Over Time (line chart) -->
+    <section class="chart-card line-card">
+      <div class="line-header">
+        <div>
+          <h2 class="chart-title">Bug Resolution Over Time</h2>
+          <p class="chart-subtitle">Monthly opened vs. resolved — Jan–Jun 2026</p>
+        </div>
+        <div class="line-legend">
+          <span><span class="line-swatch red"></span>Opened</span>
+          <span><span class="line-swatch green"></span>Resolved</span>
+        </div>
+      </div>
+
+      <div class="line-chart">
+         <svg data-fg-d3bl624="0.8:1.69474:node_modules/recharts:1419:11:59840:722:e:LineChart:etetetetete:::::hwU" class="recharts-surface" width="973" height="240" viewBox="0 0 973 240" style="width: 100%; height: 100%;"><title></title><desc></desc><defs><clipPath id="recharts15-clip"><rect x="65" y="5" height="200" width="903"></rect></clipPath></defs><g class="recharts-cartesian-grid"><g class="recharts-cartesian-grid-horizontal"><line stroke-dasharray="3 3" stroke="#F3F4F6" data-fg-d3bl625="0.8:1.69474:node_modules/recharts:1420:13:59881:56:e:CartesianGrid::::::CTO8" fill="none" x="65" y="5" width="903" height="200" x1="65" y1="205" x2="968" y2="205"></line><line stroke-dasharray="3 3" stroke="#F3F4F6" data-fg-d3bl625="0.8:1.69474:node_modules/recharts:1420:13:59881:56:e:CartesianGrid::::::CTO8" fill="none" x="65" y="5" width="903" height="200" x1="65" y1="155" x2="968" y2="155"></line><line stroke-dasharray="3 3" stroke="#F3F4F6" data-fg-d3bl625="0.8:1.69474:node_modules/recharts:1420:13:59881:56:e:CartesianGrid::::::CTO8" fill="none" x="65" y="5" width="903" height="200" x1="65" y1="105" x2="968" y2="105"></line><line stroke-dasharray="3 3" stroke="#F3F4F6" data-fg-d3bl625="0.8:1.69474:node_modules/recharts:1420:13:59881:56:e:CartesianGrid::::::CTO8" fill="none" x="65" y="5" width="903" height="200" x1="65" y1="55" x2="968" y2="55"></line><line stroke-dasharray="3 3" stroke="#F3F4F6" data-fg-d3bl625="0.8:1.69474:node_modules/recharts:1420:13:59881:56:e:CartesianGrid::::::CTO8" fill="none" x="65" y="5" width="903" height="200" x1="65" y1="5" x2="968" y2="5"></line></g><g class="recharts-cartesian-grid-vertical"><line stroke-dasharray="3 3" stroke="#F3F4F6" data-fg-d3bl625="0.8:1.69474:node_modules/recharts:1420:13:59881:56:e:CartesianGrid::::::CTO8" fill="none" x="65" y="5" width="903" height="200" x1="65" y1="5" x2="65" y2="205"></line><line stroke-dasharray="3 3" stroke="#F3F4F6" data-fg-d3bl625="0.8:1.69474:node_modules/recharts:1420:13:59881:56:e:CartesianGrid::::::CTO8" fill="none" x="65" y="5" width="903" height="200" x1="245.6" y1="5" x2="245.6" y2="205"></line><line stroke-dasharray="3 3" stroke="#F3F4F6" data-fg-d3bl625="0.8:1.69474:node_modules/recharts:1420:13:59881:56:e:CartesianGrid::::::CTO8" fill="none" x="65" y="5" width="903" height="200" x1="426.2" y1="5" x2="426.2" y2="205"></line><line stroke-dasharray="3 3" stroke="#F3F4F6" data-fg-d3bl625="0.8:1.69474:node_modules/recharts:1420:13:59881:56:e:CartesianGrid::::::CTO8" fill="none" x="65" y="5" width="903" height="200" x1="606.8" y1="5" x2="606.8" y2="205"></line><line stroke-dasharray="3 3" stroke="#F3F4F6" data-fg-d3bl625="0.8:1.69474:node_modules/recharts:1420:13:59881:56:e:CartesianGrid::::::CTO8" fill="none" x="65" y="5" width="903" height="200" x1="787.4" y1="5" x2="787.4" y2="205"></line><line stroke-dasharray="3 3" stroke="#F3F4F6" data-fg-d3bl625="0.8:1.69474:node_modules/recharts:1420:13:59881:56:e:CartesianGrid::::::CTO8" fill="none" x="65" y="5" width="903" height="200" x1="968" y1="5" x2="968" y2="205"></line></g></g><g class="recharts-layer recharts-cartesian-axis recharts-xAxis xAxis"><g class="recharts-cartesian-axis-ticks"><g class="recharts-layer recharts-cartesian-axis-tick"><text orientation="bottom" width="903" height="30" data-fg-d3bl626="0.8:1.69474:node_modules/recharts:1421:13:59950:100:e:XAxis::::::BN8z" stroke="none" font-size="12" x="65" y="213" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="middle" fill="#9CA3AF"><tspan x="65" dy="0.71em">Jan</tspan></text></g><g class="recharts-layer recharts-cartesian-axis-tick"><text orientation="bottom" width="903" height="30" data-fg-d3bl626="0.8:1.69474:node_modules/recharts:1421:13:59950:100:e:XAxis::::::BN8z" stroke="none" font-size="12" x="245.6" y="213" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="middle" fill="#9CA3AF"><tspan x="245.6" dy="0.71em">Feb</tspan></text></g><g class="recharts-layer recharts-cartesian-axis-tick"><text orientation="bottom" width="903" height="30" data-fg-d3bl626="0.8:1.69474:node_modules/recharts:1421:13:59950:100:e:XAxis::::::BN8z" stroke="none" font-size="12" x="426.2" y="213" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="middle" fill="#9CA3AF"><tspan x="426.2" dy="0.71em">Mar</tspan></text></g><g class="recharts-layer recharts-cartesian-axis-tick"><text orientation="bottom" width="903" height="30" data-fg-d3bl626="0.8:1.69474:node_modules/recharts:1421:13:59950:100:e:XAxis::::::BN8z" stroke="none" font-size="12" x="606.8" y="213" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="middle" fill="#9CA3AF"><tspan x="606.8" dy="0.71em">Apr</tspan></text></g><g class="recharts-layer recharts-cartesian-axis-tick"><text orientation="bottom" width="903" height="30" data-fg-d3bl626="0.8:1.69474:node_modules/recharts:1421:13:59950:100:e:XAxis::::::BN8z" stroke="none" font-size="12" x="787.4" y="213" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="middle" fill="#9CA3AF"><tspan x="787.4" dy="0.71em">May</tspan></text></g><g class="recharts-layer recharts-cartesian-axis-tick"><text orientation="bottom" width="903" height="30" data-fg-d3bl626="0.8:1.69474:node_modules/recharts:1421:13:59950:100:e:XAxis::::::BN8z" stroke="none" font-size="12" x="964.0625" y="213" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="middle" fill="#9CA3AF"><tspan x="964.0625" dy="0.71em">Jun</tspan></text></g></g></g><g class="recharts-layer recharts-cartesian-axis recharts-yAxis yAxis"><g class="recharts-cartesian-axis-ticks"><g class="recharts-layer recharts-cartesian-axis-tick"><text orientation="left" width="60" height="200" data-fg-d3bl627="0.8:1.69474:node_modules/recharts:1422:13:60063:84:e:YAxis::::::4FS" stroke="none" font-size="12" x="57" y="205" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="end" fill="#9CA3AF"><tspan x="57" dy="0.355em">0</tspan></text></g><g class="recharts-layer recharts-cartesian-axis-tick"><text orientation="left" width="60" height="200" data-fg-d3bl627="0.8:1.69474:node_modules/recharts:1422:13:60063:84:e:YAxis::::::4FS" stroke="none" font-size="12" x="57" y="155" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="end" fill="#9CA3AF"><tspan x="57" dy="0.355em">15</tspan></text></g><g class="recharts-layer recharts-cartesian-axis-tick"><text orientation="left" width="60" height="200" data-fg-d3bl627="0.8:1.69474:node_modules/recharts:1422:13:60063:84:e:YAxis::::::4FS" stroke="none" font-size="12" x="57" y="105" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="end" fill="#9CA3AF"><tspan x="57" dy="0.355em">30</tspan></text></g><g class="recharts-layer recharts-cartesian-axis-tick"><text orientation="left" width="60" height="200" data-fg-d3bl627="0.8:1.69474:node_modules/recharts:1422:13:60063:84:e:YAxis::::::4FS" stroke="none" font-size="12" x="57" y="55" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="end" fill="#9CA3AF"><tspan x="57" dy="0.355em">45</tspan></text></g><g class="recharts-layer recharts-cartesian-axis-tick"><text orientation="left" width="60" height="200" data-fg-d3bl627="0.8:1.69474:node_modules/recharts:1422:13:60063:84:e:YAxis::::::4FS" stroke="none" font-size="12" x="57" y="9" class="recharts-text recharts-cartesian-axis-tick-value" text-anchor="end" fill="#9CA3AF"><tspan x="57" dy="0.355em">60</tspan></text></g></g></g><g class="recharts-layer recharts-line"><path stroke="#EF4444" stroke-width="2.5" data-fg-d3bl629="0.8:1.69474:node_modules/recharts:1424:13:60266:129:e:Line::::::DB4K" fill="none" width="903" height="200" class="recharts-curve recharts-line-curve" d="M65,78.333C125.2,66.667,185.4,55,245.6,55C305.8,55,366,108.333,426.2,108.333C486.4,108.333,546.6,31.667,606.8,31.667C667,31.667,727.2,59.444,787.4,68.333C847.6,77.222,907.8,81.111,968,85"></path><g class="recharts-layer"></g><g class="recharts-layer recharts-line-dots"><circle r="4" stroke="#EF4444" stroke-width="2.5" data-fg-d3bl629="0.8:1.69474:node_modules/recharts:1424:13:60266:129:e:Line::::::DB4K" fill="#EF4444" width="903" height="200" cx="65" cy="78.33333333333334" class="recharts-dot recharts-line-dot"></circle><circle r="4" stroke="#EF4444" stroke-width="2.5" data-fg-d3bl629="0.8:1.69474:node_modules/recharts:1424:13:60266:129:e:Line::::::DB4K" fill="#EF4444" width="903" height="200" cx="245.6" cy="55" class="recharts-dot recharts-line-dot"></circle><circle r="4" stroke="#EF4444" stroke-width="2.5" data-fg-d3bl629="0.8:1.69474:node_modules/recharts:1424:13:60266:129:e:Line::::::DB4K" fill="#EF4444" width="903" height="200" cx="426.2" cy="108.33333333333333" class="recharts-dot recharts-line-dot"></circle><circle r="4" stroke="#EF4444" stroke-width="2.5" data-fg-d3bl629="0.8:1.69474:node_modules/recharts:1424:13:60266:129:e:Line::::::DB4K" fill="#EF4444" width="903" height="200" cx="606.8" cy="31.666666666666664" class="recharts-dot recharts-line-dot"></circle><circle r="4" stroke="#EF4444" stroke-width="2.5" data-fg-d3bl629="0.8:1.69474:node_modules/recharts:1424:13:60266:129:e:Line::::::DB4K" fill="#EF4444" width="903" height="200" cx="787.4" cy="68.33333333333333" class="recharts-dot recharts-line-dot"></circle><circle r="4" stroke="#EF4444" stroke-width="2.5" data-fg-d3bl629="0.8:1.69474:node_modules/recharts:1424:13:60266:129:e:Line::::::DB4K" fill="#EF4444" width="903" height="200" cx="968" cy="85" class="recharts-dot recharts-line-dot"></circle></g></g><g class="recharts-layer recharts-line"><path stroke="#10B981" stroke-width="2.5" data-fg-d3bl630="0.8:1.69474:node_modules/recharts:1425:13:60408:131:e:Line::::::DB4K" fill="none" width="903" height="200" class="recharts-curve recharts-line-curve" d="M65,78.333C125.2,66.667,185.4,55,245.6,55C305.8,55,366,108.333,426.2,108.333C486.4,108.333,546.6,31.667,606.8,31.667C667,31.667,727.2,59.444,787.4,68.333C847.6,77.222,907.8,81.111,968,85"></path><g class="recharts-layer"></g><g class="recharts-layer recharts-line-dots"><circle r="4" stroke="#10B981" stroke-width="2.5" data-fg-d3bl630="0.8:1.69474:node_modules/recharts:1425:13:60408:131:e:Line::::::DB4K" fill="#10B981" width="903" height="200" cx="65" cy="78.33333333333334" class="recharts-dot recharts-line-dot"></circle><circle r="4" stroke="#10B981" stroke-width="2.5" data-fg-d3bl630="0.8:1.69474:node_modules/recharts:1425:13:60408:131:e:Line::::::DB4K" fill="#10B981" width="903" height="200" cx="245.6" cy="55" class="recharts-dot recharts-line-dot"></circle><circle r="4" stroke="#10B981" stroke-width="2.5" data-fg-d3bl630="0.8:1.69474:node_modules/recharts:1425:13:60408:131:e:Line::::::DB4K" fill="#10B981" width="903" height="200" cx="426.2" cy="108.33333333333333" class="recharts-dot recharts-line-dot"></circle><circle r="4" stroke="#10B981" stroke-width="2.5" data-fg-d3bl630="0.8:1.69474:node_modules/recharts:1425:13:60408:131:e:Line::::::DB4K" fill="#10B981" width="903" height="200" cx="606.8" cy="31.666666666666664" class="recharts-dot recharts-line-dot"></circle><circle r="4" stroke="#10B981" stroke-width="2.5" data-fg-d3bl630="0.8:1.69474:node_modules/recharts:1425:13:60408:131:e:Line::::::DB4K" fill="#10B981" width="903" height="200" cx="787.4" cy="68.33333333333333" class="recharts-dot recharts-line-dot"></circle><circle r="4" stroke="#10B981" stroke-width="2.5" data-fg-d3bl630="0.8:1.69474:node_modules/recharts:1425:13:60408:131:e:Line::::::DB4K" fill="#10B981" width="903" height="200" cx="968" cy="85" class="recharts-dot recharts-line-dot"></circle></g></g></svg>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+</body>
+</html>
